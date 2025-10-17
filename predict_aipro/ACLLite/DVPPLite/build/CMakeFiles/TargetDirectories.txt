@@ -1,0 +1,7 @@
+/home/HwHiAiUser/OrangePi-SIC/23-YOLO/ACLLite/DVPPLite/build/CMakeFiles/acllite_dvpp_lite.dir
+/home/HwHiAiUser/OrangePi-SIC/23-YOLO/ACLLite/DVPPLite/build/CMakeFiles/edit_cache.dir
+/home/HwHiAiUser/OrangePi-SIC/23-YOLO/ACLLite/DVPPLite/build/CMakeFiles/rebuild_cache.dir
+/home/HwHiAiUser/OrangePi-SIC/23-YOLO/ACLLite/DVPPLite/build/CMakeFiles/list_install_components.dir
+/home/HwHiAiUser/OrangePi-SIC/23-YOLO/ACLLite/DVPPLite/build/CMakeFiles/install.dir
+/home/HwHiAiUser/OrangePi-SIC/23-YOLO/ACLLite/DVPPLite/build/CMakeFiles/install/local.dir
+/home/HwHiAiUser/OrangePi-SIC/23-YOLO/ACLLite/DVPPLite/build/CMakeFiles/install/strip.dir

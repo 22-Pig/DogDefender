@@ -1,0 +1,6 @@
+/usr/lib/libacllite_dvpp_lite.so
+/usr/include/acllite_dvpp_lite/ImageProc.h
+/usr/include/acllite_dvpp_lite/VdecHelper.h
+/usr/include/acllite_dvpp_lite/VideoRead.h
+/usr/include/acllite_dvpp_lite/VencHelper.h
+/usr/include/acllite_dvpp_lite/VideoWrite.h

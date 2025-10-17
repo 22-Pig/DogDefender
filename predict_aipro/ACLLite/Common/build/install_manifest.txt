@@ -1,0 +1,4 @@
+/usr/lib/libacllite_common.so
+/usr/include/acllite_common/Queue.h
+/usr/include/acllite_common/ThreadSafeQueue.h
+/usr/include/acllite_common/Common.h

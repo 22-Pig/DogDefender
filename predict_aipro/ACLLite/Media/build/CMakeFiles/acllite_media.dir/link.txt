@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -shared -Wl,-soname,libacllite_media.so -o libacllite_media.so CMakeFiles/acllite_media.dir/CameraRead.cpp.o   -L/usr/local/Ascend/ascend-toolkit/latest/runtime/lib64/stub  -lascendcl -lstdc++ -lacllite_common -lpthread -lavcodec -lavformat -lavutil -lswresample -lswscale -lavdevice -ldl 

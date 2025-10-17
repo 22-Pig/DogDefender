@@ -1,0 +1,7 @@
+/home/HwHiAiUser/OrangePi-SIC/23-YOLO/ACLLite/Media/build/CMakeFiles/acllite_media.dir
+/home/HwHiAiUser/OrangePi-SIC/23-YOLO/ACLLite/Media/build/CMakeFiles/edit_cache.dir
+/home/HwHiAiUser/OrangePi-SIC/23-YOLO/ACLLite/Media/build/CMakeFiles/rebuild_cache.dir
+/home/HwHiAiUser/OrangePi-SIC/23-YOLO/ACLLite/Media/build/CMakeFiles/list_install_components.dir
+/home/HwHiAiUser/OrangePi-SIC/23-YOLO/ACLLite/Media/build/CMakeFiles/install.dir
+/home/HwHiAiUser/OrangePi-SIC/23-YOLO/ACLLite/Media/build/CMakeFiles/install/local.dir
+/home/HwHiAiUser/OrangePi-SIC/23-YOLO/ACLLite/Media/build/CMakeFiles/install/strip.dir

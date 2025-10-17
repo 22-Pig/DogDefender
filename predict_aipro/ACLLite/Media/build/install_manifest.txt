@@ -1,0 +1,2 @@
+/usr/lib/libacllite_media.so
+/usr/include/acllite_media/CameraRead.h
